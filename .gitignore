@@ -1,0 +1,14 @@
+# Local projects, user images and renders
+*.phoneproject.json
+*.mp4
+*.webm
+*.zip
+exports/
+frames/
+projects/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
