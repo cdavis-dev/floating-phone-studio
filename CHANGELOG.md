@@ -17,3 +17,7 @@
 ## v1.0.0
 - Initial production build from Test 23.
 - Portable project files and deterministic PNG export.
+
+## v1.0.3 — demo asset update
+
+- Replace bundled reference images with original, unbranded SVG artwork; preserve the existing display dimensions and editor behavior.
