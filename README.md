@@ -4,6 +4,8 @@
 
 A local, browser-based 3D product animation and video production engine. No paid API, server-side rendering, or installation required.
 
+![Editor UI](docs/editor-ui.png)
+
 ## Getting started
 
 Open `index.html` in a current desktop Chrome or Edge browser. An internet connection is needed to load Three.js 0.170.0 from its pinned CDN URL. Use a WebGL-capable browser/GPU. Direct video encoding additionally requires supported WebCodecs codecs; PNG export is available as a fallback.
