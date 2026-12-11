@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — editor UI redesign
+- Dark, full-window editor layout: top bar (project name, Open, Save, Export), central stage with a floating view-tool rail and a transport bar, a keyframe-track dock, and a tabbed inspector (Animate / Scene / Export).
+- All seven keyframe tracks now have labelled, colour-coded lanes.
+- Restyled controls (sliders with filled tracks, selects, number fields, file pickers) and collapsible inspector sections with icons.
+- Toasts for project save/export messages when their panel is not visible; live status indicator.
+- Responsive layout down to phone widths. No changes to rendering, keyframe, project-file or export logic; every control keeps its id.
+
 ## v1.0.3
 - Higher rounded-corner and bevel tessellation; improved surface normals.
 - Master-quality video export.
