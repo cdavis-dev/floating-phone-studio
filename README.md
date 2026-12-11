@@ -27,9 +27,9 @@ Open `index.html` in a current desktop Chrome or Edge browser. An internet conne
 
 ## Repository and development
 
-`index.html` is the exact standalone v1.0.3 build validated by the user. Keep it as the reference before separating source modules. Git tags mark the imported production snapshots v1.0.0 through v1.0.3; these are reconstructed snapshots, not the original historical commits.
+`index.html` is based on the standalone v1.0.3 production candidate, with original, generic SVG demonstration imagery replacing the prior embedded reference assets. The screen remains 466 × 1010 pixels.
 
-Keep `main` stable. Use feature/fix branches, test saved-project compatibility, and tag validated releases. Do not commit personal projects, user screenshots or exported videos. This version includes embedded reference imagery; keep the repository private until rights and privacy have been reviewed. No public/open-source license is granted by this import.
+Keep `main` stable. Use feature/fix branches, test saved-project compatibility, and tag validated releases. Do not commit personal projects, user screenshots or exported videos. The current build contains only generic bundled demo imagery. User-uploaded assets and saved projects remain local unless explicitly shared. Review repository history separately before publishing. No public/open-source license is granted by this import.
 
 ## Validation status
 
